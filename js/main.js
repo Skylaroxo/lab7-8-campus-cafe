@@ -37,6 +37,14 @@ themeBtn.addEventListener("click", () => {
 
 // PART C: CARDS FROM THE ARRAY
 // - priceLabel(price): "Free" if 0, "Under $5" if less than 5, else "$" + price.
+function priceLabel(price) {
+  if (price === 0) {
+    return "Free";
+  } else if (price < 5) {
+    return "Under $5";
+  }
+  return "$" + price;
+}
 // - cardHTML(item): returns the HTML for one card
 //   (col-12 md:col-6 lg:col-4, card h-100, card-body).
 //   It shows title, category, priceLabel(price) and a Save button with
