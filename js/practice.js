@@ -13,13 +13,38 @@ function show(text) {
 show("Warm-up page is working");
 
 // Task 1: Variables
+const myName = "Skylar";
+const myCity = "Mississauga";
+let visits = 0;
+visits = visits + 1;
+show(`Hello, ${myName} from ${myCity}. Visits: ${visits}`);
 
 
 // Task 2: Function and if (ticketLabel)
+function ticketLabel(age) {
+  let label;
+  if (age < 12) {
+    label = "Child";
+  } else if (age < 65) {
+    label = "Adult";
+  } else {
+    label = "Senior";
+  }
+  return label;
+}
 
+show(`Age 8: ${ticketLabel(8)}`);
+show(`Age 30: ${ticketLabel(30)}`);
+show(`Age 70: ${ticketLabel(70)}`);
 
 // Task 3: Array of places
+const places = ["Toronto", "Mississauga", "Montreal", "Vancouver", "Ottawa"];
+show(`Number of places: ${places.length}`);
+show(`Last place: ${places[places.length - 1]}`);
 
+for (const place of places) {
+  show(`Place: ${place}`);
+}
 
 // Task 4: Array of objects
 
